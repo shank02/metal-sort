@@ -45,3 +45,7 @@ reports/figures/
 
 # Logs
 *.log
+
+# Private planning and interview notes
+SteelSort_Master_Spec_v3.md
+TALK.md
