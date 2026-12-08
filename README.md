@@ -6,9 +6,6 @@ a timing-constrained sorting controller, so the achievable **copper recovery**,
 **steel-stream purity**, and **steel loss** can be measured as a function of
 belt speed, inference latency, actuator cooldown, and perception error rates.
 
-Written as a two-day interview project for Möbius Industries. Public dataset,
-public tooling, local only, no proprietary data.
-
 ---
 
 ## Honest framing
@@ -23,8 +20,7 @@ public tooling, local only, no proprietary data.
   frame spacing from the median per-frame object displacement (13.7 px) vs the
   readme's belt-speed range. Both are config values; the UI shows them with a
   simulated badge.
-- **Nothing here is Möbius Industries' system or data.** We know nothing
-  about their internal hardware or line design.
+
 
 ## What's in the box
 
@@ -51,9 +47,7 @@ steelsort/
 │   ├── M0_inspection_report.md
 │   ├── eval/               # metrics.json, benchmark.json, 5 PNGs, INTERPRETATION.md
 │   └── runs/               # Per-run event logs (JSONL) + summary.json
-├── DECISIONS.md            # Full decision log, per milestone (interview notes)
 ├── TRADEOFFS.md            # Shorter list pulled from DECISIONS for the talk
-└── TALK.md                 # 10-min outline + 3-min demo script + contingency
 ```
 
 ## Two-command setup
