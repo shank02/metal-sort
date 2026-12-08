@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+.badge {
+  @apply inline-flex items-center gap-1 rounded px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider;
+}
+.badge-oracle {
+  @apply bg-amber-500/20 text-amber-300 border border-amber-500/40;
+}
+.badge-measured {
+  @apply bg-emerald-500/15 text-emerald-300 border border-emerald-500/40;
+}
+.badge-simulated {
+  @apply bg-sky-500/15 text-sky-300 border border-sky-500/40;
+}
+.card {
+  @apply rounded-lg border border-slate-800 bg-slate-900/70 p-4;
+}
+.tab-btn {
+  @apply px-4 py-2 text-sm font-medium rounded-t border-b-2 border-transparent text-slate-400 hover:text-slate-100;
+}
+.tab-btn-active {
+  @apply text-slate-100 border-sky-500;
+}
+.stat-label {
+  @apply text-xs uppercase tracking-wider text-slate-400;
+}
+.stat-value {
+  @apply text-2xl font-semibold text-slate-100;
+}
