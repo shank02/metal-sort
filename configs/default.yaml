@@ -1,0 +1,45 @@
+# SteelSort default config. All physical numbers are simulation assumptions;
+# see DECISIONS.md and reports/M0_inspection_report.md for how they were derived.
+
+scale:
+  px_per_m: 3736.0        # measured belt width in px / assumed 1.0 m
+  image_height_px: 2160
+  image_width_px: 3840
+
+time:
+  belt_travel_px_per_frame: 13.7   # measured median y-shift per frame (M0)
+  belt_speed_m_s: 0.37             # implied recorded speed; parameter for M2+
+
+geometry:
+  observation_line_frac: 0.35
+  actuator_line_frac: 0.85
+
+tracker:
+  max_match_distance_px: 80.0
+  max_missed_frames: 3
+  min_hits_to_confirm: 2
+  velocity_prior_px_per_frame: 13.7
+
+latency:
+  inference_latency_s: 0.015   # 15 ms: proxy; benchmark in M3 will replace
+  comm_latency_s: 0.002
+  actuator_response_s: 0.010
+
+actuator:
+  duration_s: 0.020
+  cooldown_s: 0.015
+
+controller:
+  confidence_threshold: 0.5
+  min_decision_hits: 2
+  require_full_visibility_for_decision: true
+  truncation_margin_px: 2.0
+
+synthetic:
+  enabled: false
+  seed: 0
+  miss_prob: 0.0
+  false_prob: 0.0
+  class_confusion_prob: 0.0
+  confidence_noise_std: 0.0
+  localization_noise_px: 0.0
