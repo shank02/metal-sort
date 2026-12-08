@@ -1,0 +1,47 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node / React
+node_modules/
+dist/
+web/dist/
+web/node_modules/
+*.tsbuildinfo
+
+# Dataset and downloaded model weights
+data/
+*.zip
+*.pt
+*.pth
+*.onnx
+
+# Generated simulation and evaluation artifacts
+reports/runs/
+reports/api_runs/
+reports/eval/
+reports/figures/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# macOS and external drive metadata
+.DS_Store
+._*
+.AppleDouble
+.Spotlight-V100
+.Trashes
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
