@@ -163,5 +163,4 @@ See `DECISIONS.md` and `TRADEOFFS.md` for the full list.
 ## License / data
 
 Dataset: [SteelDS (Zenodo 20271102)](https://zenodo.org/records/20271102), CC BY 4.0, used via the extracted a1 subset.
-Proxy model weights: YOLO11n-seg from Ultralytics (AGPL-3.0); download on first run.
-This repo's code: provided as an interview deliverable; no license declared.
+proxy model weigths: YOLO11n-seg from Ultralytics (AGPL-3.0)
